@@ -1,3 +1,4 @@
+import Image from "next/image";
 import Link from "next/link";
 import { ExternalLink } from "@/components/Links";
 import { containerClass } from "@/components/styles";
@@ -9,9 +10,15 @@ export function Footer() {
   return (
     <footer className="bg-petroleum pb-28 text-cream md:pb-12">
       <div className={`${containerClass} py-12`}>
-        <p className="font-display text-xl font-medium">
-          diestra · {site.descriptor}
-        </p>
+        <Image
+          src="/logo-blanco.svg"
+          alt="Diestra"
+          width={1134}
+          height={338}
+          unoptimized
+          className="h-12 w-auto"
+        />
+        <p className="mt-3 font-display text-xl font-medium">{site.descriptor}</p>
         <ul className="mt-6 space-y-1">
           <li>
             <a

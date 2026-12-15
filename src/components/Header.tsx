@@ -1,5 +1,6 @@
 "use client";
 
+import Image from "next/image";
 import Link from "next/link";
 import { useId, useState, type KeyboardEvent } from "react";
 import { CloseIcon, MenuIcon } from "@/components/icons";
@@ -30,14 +31,15 @@ export function Header() {
     >
       <div className={containerClass}>
         <div className="flex items-center justify-between gap-3 py-3">
-          <Link
-            href="/#inicio"
-            className="inline-flex shrink-0 flex-col font-display text-xl font-medium tracking-tight text-petroleum"
-          >
-            diestra
-            <span
-              aria-hidden="true"
-              className="mt-1 h-0.5 w-6 rounded-full bg-terracotta"
+          <Link href="/#inicio" className="inline-flex shrink-0">
+            <Image
+              src="/logo.svg"
+              alt="Diestra"
+              width={1134}
+              height={338}
+              unoptimized
+              priority
+              className="h-10 w-auto md:h-11"
             />
           </Link>
           <nav className="hidden items-center xl:flex" aria-label="Secciones">

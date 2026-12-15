@@ -40,7 +40,7 @@ WhatsApp, correo, redes, enlace de Rafi y las opciones del sitio: `src/config/si
 - **Foto de Diego.** Está en `public/diego.jpg` y se muestra en la sección "Quién está detrás". Para cambiarla, reemplazá ese archivo (cuadrado, cara centrada) y volvé a generar el sitio.
 - **Enlace directo a Rafi.** Completá `rafiUrl` en `src/config/site.ts`.
 - **Instagram y LinkedIn.** Completá `instagram` y `linkedin` en `src/config/site.ts`. Si quedan vacíos, no aparecen en el pie.
-- **Logo.** Hoy el encabezado escribe "diestra" en Sora. El archivo `public/logo.svg` está listo para reemplazarlo. Cuando haya logo definitivo, sustituí ese archivo y actualizá el wordmark en `src/components/Header.tsx`.
+- **Logo.** El encabezado usa `public/logo.svg` y el pie, `public/logo-blanco.svg`. El isotipo solo está en `public/isotipo.svg`.
 - **Correo visible.** Cuando `hola@diestra.ar` funcione, pasá `showEmail` a `true`.
 
 ## Color de los botones
