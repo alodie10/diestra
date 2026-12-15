@@ -10,6 +10,7 @@ export function JsonLd() {
     description: string;
     areaServed: string;
     telephone: string;
+    email?: string;
     sameAs?: string[];
   } = {
     "@context": "https://schema.org",
@@ -20,6 +21,10 @@ export function JsonLd() {
     areaServed: "AR",
     telephone: site.telephone,
   };
+
+  if (site.showEmail) {
+    data.email = site.email;
+  }
 
   if (sameAs.length > 0) {
     data.sameAs = [...sameAs];
