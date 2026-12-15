@@ -17,7 +17,7 @@ export const site = {
   linkedin: "https://www.linkedin.com/in/diegocristianalonso/",
   showPrices: true, // precios aprobados por Diego el 15/12/2026; si más adelante es false, todos los precios se muestran como "Consultanos"
   priceCurrencyNote: "Precios en pesos argentinos", // se muestra debajo de las condiciones de la sección Servicios. No agregar menciones a IVA.
-  indexable: false, // mientras sea false, robots.txt bloquea todo y las páginas llevan noindex. Cambiar a true recién cuando Diego decida lanzar.
+  indexable: true, // sitio lanzado el 15/12/2026; robots.txt permite todo y las páginas son indexables
   location: "San Rafael, Mendoza, Argentina",
 } as const;
 
