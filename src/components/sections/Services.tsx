@@ -33,7 +33,9 @@ export function Services() {
               <p className="mt-1 font-medium">{service.tagline}</p>
               <p className="mt-4 flex-1 text-base leading-relaxed">{service.description}</p>
               <p className="mt-4">
-                <span className="font-medium">Precio: </span>
+                {service.showPriceLabel !== false ? (
+                  <span className="font-medium">Precio: </span>
+                ) : null}
                 {displayPrice(service.price)}
               </p>
               <p className="mt-1">

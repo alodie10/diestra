@@ -3,6 +3,8 @@ export type ServicePlan = {
   tagline: string;
   description: string;
   price: string;
+  /** Si es false, la tarjeta no antepone "Precio:". Por defecto se muestra. */
+  showPriceLabel?: boolean;
   extraLabel: string;
   extra: string;
   button: string;
@@ -20,7 +22,7 @@ export const services: ServicePlan[] = [
     tagline: "Que te encuentren en Google",
     description:
       "Dejamos tu perfil de Google completo y al día: datos, horarios, fotos, categorías y botón de WhatsApp. Actualizamos horarios y feriados, publicamos 2 novedades por mes en tu perfil y respondemos todas tus reseñas con el tono de tu negocio (las redactamos con IA y las revisamos nosotros). Te damos un kit con QR para que tus clientes te dejen reseñas y, cada trimestre, un informe de visitas y llamadas desde Google.",
-    price: "$35.000 por mes, o $95.000 por trimestre.",
+    price: "desde $35.000 por mes, o $95.000 por trimestre.",
     extraLabel: "Alta:",
     extra: "$30.000 (bonificada para clientes Premium de San Rafael 360).",
     button: "Quiero aparecer mejor en Google",
@@ -31,7 +33,7 @@ export const services: ServicePlan[] = [
     tagline: "Que te encuentren y te elijan",
     description:
       "Todo lo de Presencia Lite, más activo: novedades semanales en tu perfil de Google, respuesta a todas tus reseñas y 8 piezas de contenido para redes por mes, generadas con IA, revisadas y listas para publicar. Cada mes te mandamos un informe de una página con tus números.",
-    price: "$75.000 por mes.",
+    price: "desde $75.000 por mes.",
     extraLabel: "Alta:",
     extra:
       "$60.000 (bonificada para clientes Premium y para quienes ya tienen Presencia Lite).",
@@ -43,7 +45,7 @@ export const services: ServicePlan[] = [
     tagline: "Que nadie se quede sin respuesta",
     description:
       "Un asistente con IA, como Rafi, el de San Rafael 360, para el WhatsApp o la web de tu negocio. Contesta horarios, precios, ubicación y preguntas frecuentes, toma reservas o turnos a cualquier hora y le pasa a una persona lo que no puede resolver. Incluye la carga de precios y preguntas frecuentes, ajustes mensuales y un resumen de las consultas.",
-    price: "$95.000 por mes.",
+    price: "desde $95.000 por mes.",
     extraLabel: "Alta:",
     extra: "$150.000 (50 % para clientes Premium de San Rafael 360).",
     button: "Quiero mi asistente",
@@ -55,9 +57,10 @@ export const services: ServicePlan[] = [
     description:
       "Si las reservas se anotan en un cuaderno, los pedidos llegan desordenados por WhatsApp o el stock vive en una planilla que nadie actualiza, lo ordenamos: seguimiento de clientes, recordatorios de turnos y cobros, un CRM simple sobre WhatsApp, planillas o paneles de stock y pedidos. Primero entendemos cómo trabajás; después elegimos la herramienta justa.",
     price:
-      "proyectos desde $450.000 (diagnóstico incluido; 50 % al inicio y 50 % contra entrega).",
-    extraLabel: "Soporte opcional:",
-    extra: "desde $120.000 por mes.",
+      "a medida. Contanos tu caso y lo charlamos sin compromiso; recién después, si tiene sentido, te pasamos una propuesta.",
+    showPriceLabel: false,
+    extraLabel: "Soporte:",
+    extra: "opcional, lo vemos según el proyecto.",
     button: "Contame tu caso",
     message: "Hola, quiero contarte un caso para automatizar.",
   },
