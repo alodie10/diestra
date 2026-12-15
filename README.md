@@ -37,7 +37,7 @@ WhatsApp, correo, redes, enlace de Rafi y las opciones del sitio: `src/config/si
 
 ## Cómo completar los [COMPLETAR]
 
-- **Foto de Diego.** Guardá la imagen como `public/diego.jpg`. Mientras ese archivo no exista, la sección "Quién está detrás" muestra el texto `[COMPLETAR: foto de Diego]`. Después de agregarla, volvé a generar el sitio.
+- **Foto de Diego.** Está en `public/diego.jpg` y se muestra en la sección "Quién está detrás". Para cambiarla, reemplazá ese archivo (cuadrado, cara centrada) y volvé a generar el sitio.
 - **Enlace directo a Rafi.** Completá `rafiUrl` en `src/config/site.ts`.
 - **Instagram y LinkedIn.** Completá `instagram` y `linkedin` en `src/config/site.ts`. Si quedan vacíos, no aparecen en el pie.
 - **Logo.** Hoy el encabezado escribe "diestra" en Sora. El archivo `public/logo.svg` está listo para reemplazarlo. Cuando haya logo definitivo, sustituí ese archivo y actualizá el wordmark en `src/components/Header.tsx`.
