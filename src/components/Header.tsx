@@ -59,7 +59,10 @@ export function Header() {
               </span>
             ))}
           </nav>
-          <WhatsAppLink className={`${primaryButtonClass} max-md:hidden shrink-0`}>
+          <WhatsAppLink
+            origen="encabezado"
+            className={`${primaryButtonClass} max-md:hidden shrink-0`}
+          >
             Escribinos por WhatsApp
           </WhatsAppLink>
           <button
@@ -78,7 +81,7 @@ export function Header() {
           </button>
         </div>
         <div className="pb-3 md:hidden">
-          <WhatsAppLink className={`${primaryButtonClass} w-full`}>
+          <WhatsAppLink origen="menu_movil" className={`${primaryButtonClass} w-full`}>
             Escribinos por WhatsApp
           </WhatsAppLink>
         </div>

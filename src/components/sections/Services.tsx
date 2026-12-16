@@ -44,6 +44,8 @@ export function Services() {
               </p>
               <WhatsAppLink
                 message={service.message}
+                origen="servicios"
+                servicio={service.name}
                 className={`${primaryButtonClass} mt-5 w-full`}
               >
                 {service.button}

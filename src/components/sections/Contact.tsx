@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { ContactForm } from "@/components/ContactForm";
 import { WhatsAppLink } from "@/components/Links";
+import { TrackedLink } from "@/components/TrackedLink";
 import { containerClass, primaryButtonClass, sectionTitleClass } from "@/components/styles";
 import { interests } from "@/config/plans";
 import { site, whatsappHref } from "@/config/site";
@@ -17,19 +18,24 @@ export function Contact() {
             Escribinos por WhatsApp o dejanos tus datos. Te respondemos y coordinamos una
             charla corta, sin compromiso.
           </p>
-          <WhatsAppLink className={`${primaryButtonClass} mt-6 w-full sm:w-auto`}>
+          <WhatsAppLink
+            origen="contacto"
+            className={`${primaryButtonClass} mt-6 w-full sm:w-auto`}
+          >
             Escribinos por WhatsApp
           </WhatsAppLink>
           <p className="mt-4">
-            <a
+            <TrackedLink
               href={whatsappHref()}
               target="_blank"
               rel="noopener noreferrer"
               className="inline-flex min-h-12 items-center font-medium text-petroleum underline underline-offset-4"
+              evento="clic_whatsapp"
+              datos={{ origen: "contacto" }}
             >
               {site.whatsappDisplay}
               <span className="sr-only"> (se abre en una pestaña nueva)</span>
-            </a>
+            </TrackedLink>
           </p>
           <ContactForm interests={interests} />
           <p className="mt-4">

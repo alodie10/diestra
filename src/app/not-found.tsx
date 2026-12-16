@@ -26,7 +26,10 @@ export default function NotFound() {
           <Link href="/" className={`${primaryButtonClass} w-full sm:w-auto`}>
             Volver al inicio
           </Link>
-          <WhatsAppLink className="inline-flex min-h-12 w-full cursor-pointer items-center justify-center rounded-full border-2 border-petroleum px-5 py-3 text-center text-base font-medium text-petroleum sm:w-auto">
+          <WhatsAppLink
+            origen="404"
+            className="inline-flex min-h-12 w-full cursor-pointer items-center justify-center rounded-full border-2 border-petroleum px-5 py-3 text-center text-base font-medium text-petroleum sm:w-auto"
+          >
             Escribinos por WhatsApp
           </WhatsAppLink>
         </div>

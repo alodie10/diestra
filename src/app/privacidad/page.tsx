@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { TrackedLink } from "@/components/TrackedLink";
 import { containerClass, proseClass, sectionTitleClass } from "@/components/styles";
 import { site } from "@/config/site";
 
@@ -28,12 +29,14 @@ export default function PrivacyPage() {
           y mensaje) los usamos solo para responderte y conversar sobre nuestros servicios. No
           los vendemos ni los compartimos con terceros para publicidad. Si querés que los
           borremos, escribinos a{" "}
-          <a
+          <TrackedLink
             href={`mailto:${site.email}`}
             className="font-medium text-petroleum underline underline-offset-4"
+            evento="clic_email"
+            datos={{ origen: "privacidad" }}
           >
             {site.email}
-          </a>
+          </TrackedLink>
           .
         </p>
       </div>

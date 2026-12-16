@@ -1,6 +1,7 @@
 import Image from "next/image";
 import Link from "next/link";
 import { ExternalLink } from "@/components/Links";
+import { TrackedLink } from "@/components/TrackedLink";
 import { containerClass } from "@/components/styles";
 import { site, socialProfiles, whatsappBaseHref } from "@/config/site";
 
@@ -21,24 +22,28 @@ export function Footer() {
         <p className="mt-3 font-display text-xl font-medium">{site.descriptor}</p>
         <ul className="mt-6 space-y-1">
           <li>
-            <a
+            <TrackedLink
               href={whatsappBaseHref()}
               target="_blank"
               rel="noopener noreferrer"
               className="inline-flex min-h-12 items-center underline underline-offset-4"
+              evento="clic_whatsapp"
+              datos={{ origen: "pie" }}
             >
               WhatsApp: {site.whatsappDisplay}
               <span className="sr-only"> (se abre en una pestaña nueva)</span>
-            </a>
+            </TrackedLink>
           </li>
           {site.showEmail ? (
             <li>
-              <a
+              <TrackedLink
                 href={`mailto:${site.email}`}
                 className="inline-flex min-h-12 items-center underline underline-offset-4"
+                evento="clic_email"
+                datos={{ origen: "pie" }}
               >
                 Correo: {site.email}
-              </a>
+              </TrackedLink>
             </li>
           ) : null}
           <li className="inline-flex min-h-12 items-center">
@@ -52,6 +57,8 @@ export function Footer() {
                 <ExternalLink
                   href={profile.href}
                   className="inline-flex min-h-12 items-center underline underline-offset-4"
+                  evento={profile.href === site.linkedin ? "clic_linkedin" : undefined}
+                  datos={profile.href === site.linkedin ? { origen: "pie" } : undefined}
                 >
                   {profile.label}
                 </ExternalLink>

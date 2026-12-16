@@ -23,7 +23,7 @@ export function Hero() {
           todo el país, con precios claros y alguien que responde.
         </p>
         <div className="mt-8 flex flex-col gap-3 sm:flex-row">
-          <WhatsAppLink className={`${primaryButtonClass} w-full sm:w-auto`}>
+          <WhatsAppLink origen="inicio" className={`${primaryButtonClass} w-full sm:w-auto`}>
             Escribinos por WhatsApp
           </WhatsAppLink>
           <a href="#servicios" className={`${secondaryOnDarkClass} w-full sm:w-auto`}>

@@ -1,5 +1,6 @@
 "use client";
 
+import { track } from "@vercel/analytics";
 import { useState, type FormEvent } from "react";
 import { whatsappHref } from "@/config/site";
 import { primaryButtonClass } from "@/components/styles";
@@ -69,6 +70,8 @@ export function ContactForm({ interests }: { interests: readonly string[] }) {
     ]
       .filter((part) => part.length > 0)
       .join(" ");
+
+    track("envio_formulario", { interes });
 
     const anchor = document.createElement("a");
     anchor.href = whatsappHref(text);
