@@ -21,7 +21,7 @@ export function Services() {
           {servicesIntro.title}
         </h2>
         <p className="mt-4 max-w-3xl text-lg leading-relaxed">{servicesIntro.lede}</p>
-        <div className="mt-8 grid grid-cols-1 gap-4 md:grid-cols-2 xl:grid-cols-4">
+        <div className="mt-8 grid grid-cols-1 gap-4 md:grid-cols-2 xl:grid-cols-3">
           {services.map((service) => (
             <article
               key={service.name}
@@ -38,10 +38,12 @@ export function Services() {
                 ) : null}
                 {displayPrice(service.price)}
               </p>
-              <p className="mt-1">
-                <span className="font-medium">{service.extraLabel} </span>
-                {displayPrice(service.extra)}
-              </p>
+              {service.extra ? (
+                <p className="mt-1">
+                  <span className="font-medium">{service.extraLabel} </span>
+                  {displayPrice(service.extra)}
+                </p>
+              ) : null}
               <WhatsAppLink
                 message={service.message}
                 origen="servicios"

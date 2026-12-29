@@ -37,7 +37,7 @@ WhatsApp, correo, redes, enlace de Rafi y las opciones del sitio: `src/config/si
 
 ## Cómo completar los [COMPLETAR]
 
-- **Foto de Diego.** Está en `public/diego.jpg` y se muestra en la sección "Quién está detrás". Para cambiarla, reemplazá ese archivo (cuadrado, cara centrada) y volvé a generar el sitio.
+- **Foto de Diego.** Está en `public/diego.jpg` y se muestra en la sección "Quién está detrás". La foto de Alejandro está en `public/alejandro.jpg`. Para cambiarla, reemplazá ese archivo (cuadrado, cara centrada) y volvé a generar el sitio.
 - **Enlace directo a Rafi.** Completá `rafiUrl` en `src/config/site.ts`.
 - **Instagram y LinkedIn.** Completá `instagram` y `linkedin` en `src/config/site.ts`. Si quedan vacíos, no aparecen en el pie.
 - **Logo.** El encabezado usa `public/logo.svg` y el pie, `public/logo-blanco.svg`. El isotipo solo está en `public/isotipo.svg`.

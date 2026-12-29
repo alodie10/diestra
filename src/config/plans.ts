@@ -5,8 +5,8 @@ export type ServicePlan = {
   price: string;
   /** Si es false, la tarjeta no antepone "Precio:". Por defecto se muestra. */
   showPriceLabel?: boolean;
-  extraLabel: string;
-  extra: string;
+  extraLabel?: string;
+  extra?: string;
   button: string;
   message: string;
 };
@@ -64,6 +64,26 @@ export const services: ServicePlan[] = [
     button: "Contame tu caso",
     message: "Hola, quiero contarte un caso para automatizar.",
   },
+  {
+    name: "Contenido para empresas",
+    tagline: "Que se entienda lo que hacés",
+    description:
+      "Textos de fondo para que tu empresa explique bien lo que hace, con mirada periodística, datos verificados y la voz de tu marca. Escribimos casos de éxito, contenido técnico y especializado para blogs corporativos y redes, y campañas de captación y fidelización. También preparamos guiones y discursos, media training, ghostwriting y corrección de estilo, y damos talleres de escritura creativa para equipos.",
+    price: "A consultar. Contanos qué necesitás y te pasamos una propuesta.",
+    showPriceLabel: false,
+    button: "Quiero contenido para mi empresa",
+    message: "Hola, me interesa Contenido para empresas.",
+  },
+  {
+    name: "Juegos a medida",
+    tagline: "Que tu marca se recuerde jugando",
+    description:
+      "Juegos con la identidad de tu marca para promociones y para conseguir contactos de clientes, o para capacitar a tu equipo de una forma más entretenida. Primero entendemos qué querés lograr y a quién querés llegar; después armamos el juego.",
+    price: "A consultar. Contanos tu idea y te pasamos una propuesta.",
+    showPriceLabel: false,
+    button: "Quiero un juego a medida",
+    message: "Hola, me interesa un juego a medida.",
+  },
 ];
 
 export const sanRafaelOffer = {
@@ -97,5 +117,7 @@ export const interests = [
   "Presencia con IA",
   "Asistente IA",
   "Automatización",
+  "Contenido para empresas",
+  "Juegos a medida",
   "Todavía no sé",
 ] as const;
