@@ -10,7 +10,7 @@ import { containerClass, primaryButtonClass } from "@/components/styles";
 const navLinks = [
   { href: "/#servicios", label: "Servicios" },
   { href: "/#como-trabajamos", label: "Cómo trabajamos" },
-  { href: "/#san-rafael-360", label: "San Rafael 360" },
+  { href: "/#san-rafael-360", label: "Proyectos" },
   { href: "/#preguntas", label: "Preguntas" },
 ];
 

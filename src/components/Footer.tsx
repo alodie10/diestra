@@ -75,6 +75,14 @@ export function Footer() {
           </ExternalLink>
         </p>
         <p className="mt-2">
+          <ExternalLink
+            href={site.netopicsUrl}
+            className="inline-flex min-h-12 items-center underline underline-offset-4"
+          >
+            NeTopics, el medio de Alejandro Alonso
+          </ExternalLink>
+        </p>
+        <p className="mt-2">
           <Link
             href="/privacidad"
             className="inline-flex min-h-12 items-center underline underline-offset-4"

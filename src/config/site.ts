@@ -12,6 +12,8 @@ export const site = {
   email: "hola@diestra.ar",
   showEmail: true, // casilla hola@diestra.ar activa (reenvío ImprovMX) desde el 15/12/2026
   sr360Url: "https://sanrafael360.com",
+  netopicsUrl: "https://netopics.net.ar",
+  netopicsInstagramUrl: "https://www.instagram.com/netopicsit/",
   rafiUrl: "", // [COMPLETAR] enlace directo a Rafi; si está vacío, usar sr360Url
   instagram: "", // [COMPLETAR]
   linkedin: "https://www.linkedin.com/in/diegocristianalonso/",

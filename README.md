@@ -27,7 +27,7 @@ npm run start
 
 Precios, textos de cada servicio, combos y la franja de San Rafael 360: `src/config/plans.ts`.
 
-WhatsApp, correo, redes, enlace de Rafi y las opciones del sitio: `src/config/site.ts`.
+WhatsApp, correo, redes, enlace de Rafi, enlaces de NeTopics y las opciones del sitio: `src/config/site.ts`.
 
 - `showPrices`: en `true` se ven los precios. En `false`, todos los precios se muestran como "Consultanos".
 - `showEmail`: en `false` el pie no muestra el correo. Pasalo a `true` cuando la casilla `hola@diestra.ar` funcione.

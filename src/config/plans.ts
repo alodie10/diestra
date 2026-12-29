@@ -7,6 +7,7 @@ export type ServicePlan = {
   showPriceLabel?: boolean;
   extraLabel?: string;
   extra?: string;
+  sample?: { label: string; href: string };
   button: string;
   message: string;
 };
@@ -71,6 +72,7 @@ export const services: ServicePlan[] = [
       "Textos de fondo para que tu empresa explique bien lo que hace, con mirada periodística, datos verificados y la voz de tu marca. Escribimos casos de éxito, contenido técnico y especializado para blogs corporativos y redes, y campañas de captación y fidelización. También preparamos guiones y discursos, media training, ghostwriting y corrección de estilo, y damos talleres de escritura creativa para equipos.",
     price: "A consultar. Contanos qué necesitás y te pasamos una propuesta.",
     showPriceLabel: false,
+    sample: { label: "Mirá el trabajo de Alejandro en NeTopics", href: "https://netopics.net.ar" },
     button: "Quiero contenido para mi empresa",
     message: "Hola, me interesa Contenido para empresas.",
   },

@@ -32,6 +32,16 @@ export function Services() {
               </h3>
               <p className="mt-1 font-medium">{service.tagline}</p>
               <p className="mt-4 flex-1 text-base leading-relaxed">{service.description}</p>
+              {service.sample ? (
+                <p className="mt-3">
+                  <ExternalLink
+                    href={service.sample.href}
+                    className="font-medium text-petroleum underline underline-offset-4"
+                  >
+                    {service.sample.label}
+                  </ExternalLink>
+                </p>
+              ) : null}
               <p className="mt-4">
                 {service.showPriceLabel !== false ? (
                   <span className="font-medium">Precio: </span>
